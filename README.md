@@ -10,7 +10,7 @@ I like turning ideas into interactive, responsive apps, and I test them carefull
 [![](https://img.shields.io/github/followers/abot-bit?label=GitHub%20Followers)](https://github.com/abot-bit)
 
 ### Languages
-![My Skills](https://skillicons.dev/icons?i=js,html,css,java,python,c,dart,solidity)
+![My Skills](https://skillicons.dev/icons?i=js,html,css,java,python,c,dart)
 
 ### Frameworks & Libraries
 ![My Skills](https://skillicons.dev/icons?i=react,tailwind,vite,threejs,flutter)
@@ -24,9 +24,6 @@ I like turning ideas into interactive, responsive apps, and I test them carefull
 ### Design & Diagramming
 ![FigCraft](https://img.shields.io/badge/FigCraft-UI%20Design-b30000?style=for-the-badge)
 ![draw.io](https://img.shields.io/badge/draw.io-Flowchart-f08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
-
-### Currently Exploring
-Smart contracts with Solidity and Foundry.
 
 ### Statistics
 

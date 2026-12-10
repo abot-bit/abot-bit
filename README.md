@@ -30,25 +30,25 @@ I like turning ideas into interactive, responsive apps, and I test them carefull
 
 ### Statistics
 
-![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=abot-bit&theme=maroongold&show_icons=true)
-
-![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abot-bit&card_width=495&langs_count=7&layout=compact&theme=maroongold)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=abot-bit&theme=maroongold&hide_border=true)
-
-<p>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abot-bit&theme=default&bg_color=260000&title_color=fdd935&text_color=e0aa3e&icon_color=f7ef8a&line_color=b30000&border_color=e4e2e2" alt="Profile details" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abot-bit&theme=default&bg_color=260000&title_color=fdd935&text_color=e0aa3e&icon_color=f7ef8a&line_color=b30000&border_color=e4e2e2" alt="Repos per language" />
+<p align="center">
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=abot-bit&theme=maroongold&show_icons=true" alt="GitHub stats" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=abot-bit&theme=maroongold&hide_border=true" alt="GitHub streak" />
 </p>
-<p>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abot-bit&theme=default&bg_color=260000&title_color=fdd935&text_color=e0aa3e&icon_color=f7ef8a&line_color=b30000&border_color=e4e2e2" alt="Most commit language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abot-bit&theme=default&bg_color=260000&title_color=fdd935&text_color=e0aa3e&icon_color=f7ef8a&line_color=b30000&border_color=e4e2e2" alt="Productive time" />
+
+<p align="center">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abot-bit&theme=default&bg_color=260000&title_color=fdd935&text_color=e0aa3e&icon_color=f7ef8a&line_color=b30000&border_color=e4e2e2" alt="Repos per language" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abot-bit&theme=default&bg_color=260000&title_color=fdd935&text_color=e0aa3e&icon_color=f7ef8a&line_color=b30000&border_color=e4e2e2" alt="Most commit language" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abot-bit&theme=default&bg_color=260000&title_color=fdd935&text_color=e0aa3e&icon_color=f7ef8a&line_color=b30000&border_color=e4e2e2" alt="Productive time" />
 </p>
 
 ### Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph-two.vercel.app/graph?username=abot-bit&bg_color=0d1117&color=fdd935&line=b30000&point=ffffff&area=true&hide_border=true)
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph-two.vercel.app/graph?username=abot-bit&bg_color=0d1117&color=fdd935&line=b30000&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+</p>
 
-![Snake animation](https://raw.githubusercontent.com/abot-bit/abot-bit/output/github-snake-dark.svg)
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/abot-bit/abot-bit/output/github-snake-dark.svg" alt="Snake animation" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=100&section=footer" />

@@ -1,24 +1,28 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=150&text=Hi,%20I'm%20Alby&fontSize=50&fontColor=fdd935&fontAlignY=45&animation=twinkling&desc=A%20Java%20and%20Software%20Developer&descSize=30&descAlignY=85&section=header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=150&text=Hi,%20I'm%20Alby&fontSize=50&fontColor=fdd935&fontAlignY=45&animation=twinkling&desc=Frontend%20Developer%20and%20Software%20Tester&descSize=28&descAlignY=85&section=header" />
 
-I'm Alby, a student with a strong interest in software development. I'm building my foundation in Java and object-oriented programming (inheritance, polymorphism, exception handling) and in database design with SQL.
+I'm Moehammad Al-Byierr' Walidhain Daulay (Alby), a Bachelor of Informatics student at Universitas Mercu Buana Yogyakarta. I have hands-on experience in frontend development with React.js and Tailwind CSS, and in software testing (QA).
 
-I enjoy learning new technologies, solving problems step by step, and working with others in a team.
+I like turning ideas into interactive, responsive apps, and I test them carefully before they ship. My team won **2nd place in Application Development at Dies Natalis FTI UMBY**. I'm always learning and open to real-world projects.
 
-<!-- GANTI: isi email / link sosmed kamu sendiri, lalu hapus tanda komentar -->
-<!--
-[![Mail Badge](https://img.shields.io/badge/-EMAIL_KAMU-dc2626?style=flat&labelColor=dc2626&logo=gmail&logoColor=white)](mailto:EMAIL_KAMU)
-[![Instagram Badge](https://img.shields.io/badge/-@USERNAME-c026d3?style=flat&labelColor=c026d3&logo=instagram&logoColor=white)](https://instagram.com/USERNAME)
-[![Linkedin Badge](https://img.shields.io/badge/-USERNAME-0284c7?style=flat&labelColor=0284c7&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/USERNAME/)
--->
+[![Mail Badge](https://img.shields.io/badge/-moehammadalbyierrwalidhaindaulay26@gmail.com-dc2626?style=flat&labelColor=dc2626&logo=gmail&logoColor=white)](mailto:moehammadalbyierrwalidhaindaulay26@gmail.com)
+[![Linkedin Badge](https://img.shields.io/badge/-Alby%20Daulay-0284c7?style=flat&labelColor=0284c7&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moehammad-al-byierr-walidhain-daulay-557178349/)
 [![](https://komarev.com/ghpvc/?username=abot-bit&color=blue&label=Profile%20Views)](https://github.com/abot-bit)
 [![](https://img.shields.io/github/followers/abot-bit?label=GitHub%20Followers)](https://github.com/abot-bit)
 
-### Core Tech Stacks
-![My Skills](https://skillicons.dev/icons?i=java,mysql,git,github)
+### Languages
+![My Skills](https://skillicons.dev/icons?i=js,html,css,java,python,c,dart,solidity)
+
+### Frameworks & Libraries
+![My Skills](https://skillicons.dev/icons?i=react,tailwind,vite,threejs,flutter)
+
+### Database
+![My Skills](https://skillicons.dev/icons?i=mysql)
 
 ### Tools
+![My Skills](https://skillicons.dev/icons?i=git,github,vscode,vercel,notion)
 
-![My Skills](https://skillicons.dev/icons?i=vscode,github,notion)
+### Currently Exploring
+Smart contracts with Solidity and Foundry.
 
 ### Statistics
 

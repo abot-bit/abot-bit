@@ -21,7 +21,6 @@ I like turning ideas into interactive, responsive apps, and I test them carefull
 ### Tools
 ![My Skills](https://skillicons.dev/icons?i=git,github,vscode,vercel,notion)
 
-### Design & Diagramming
 ![FigCraft](https://img.shields.io/badge/FigCraft-UI%20Design-b30000?style=for-the-badge)
 ![draw.io](https://img.shields.io/badge/draw.io-Flowchart-f08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 

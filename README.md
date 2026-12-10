@@ -19,10 +19,7 @@ I like turning ideas into interactive, responsive apps, and I test them carefull
 ![My Skills](https://skillicons.dev/icons?i=mysql)
 
 ### Tools
-![My Skills](https://skillicons.dev/icons?i=git,github,vscode,vercel,notion)
-
-![FigCraft](https://img.shields.io/badge/FigCraft-UI%20Design-b30000?style=for-the-badge)
-![draw.io](https://img.shields.io/badge/draw.io-Flowchart-f08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+![My Skills](https://skillicons.dev/icons?i=git,github,vscode,vercel,notion) <img src="assets/figcraft.png" width="48" height="48" alt="FigCraft" title="FigCraft" /> <img src="assets/drawio.png" width="48" height="48" alt="draw.io" title="draw.io" />
 
 ### Statistics
 

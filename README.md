@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=150&text=Hi,%20I'm%20Alby&fontSize=50&fontColor=fdd935&fontAlignY=45&animation=twinkling&desc=A%20Java%20%26%20Software%20Developer&descSize=30&descAlignY=85&section=header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=150&text=Hi,%20I'm%20Alby&fontSize=50&fontColor=fdd935&fontAlignY=45&animation=twinkling&desc=A%20Java%20and%20Software%20Developer&descSize=30&descAlignY=85&section=header" />
 
 I'm Alby, a student with a strong interest in software development. I'm building my foundation in Java and object-oriented programming (inheritance, polymorphism, exception handling) and in database design with SQL.
 
@@ -22,8 +22,8 @@ I enjoy learning new technologies, solving problems step by step, and working wi
 
 ### Statistics
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=abot-bit&theme=maroongold&show_icons=true&)
+![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=abot-bit&theme=maroongold&show_icons=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abot-bit&card_width=495&langs_count=7&layout=compact&theme=maroongold)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abot-bit&card_width=495&langs_count=7&layout=compact&theme=maroongold)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=100&section=footer" />
